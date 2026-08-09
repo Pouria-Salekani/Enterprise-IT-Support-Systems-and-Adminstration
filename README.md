@@ -265,7 +265,7 @@ Each ticket included:
 
 Documented the password reset workflow from the original user request through Active Directory administration and successful authentication validation.
 
-<img src="in-use-images/12-jira-password-reset-resolved.png" width="600">
+<img src="extra-images/12-jira-password-reset-resolved.png" width="600">
 
 
 ### DNS Incident
